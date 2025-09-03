@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ticket Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #111;
+      color: #fff;
+    }
+    header {
+      background: #e50914;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #1c1c1c;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    .card-content h3 {
+      margin: 0;
+      font-size: 20px;
+      color: #f5c518;
+    }
+    .timings {
+      margin: 10px 0;
+    }
+    .timings button {
+      background: #444;
+      border: none;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .timings button:hover {
+      background: #e50914;
+    }
+    .book-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #f5c518;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .book-btn:hover {
+      background: #e50914;
+      color: #fff;
+    }
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>🎬 Movie Ticket Booking</header>
+
+  <div class="container">
+    <!-- Movie 1 -->
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="Avatar Movie">
+      <div class="card-content">
+        <h3>Avatar: The Way of Water</h3>
+        <p>Experience the epic return to Pandora.</p>
+        <div class="timings">
+          <button>10:00 AM</button>
+          <button>1:30 PM</button>
+          <button>5:00 PM</button>
+          <button>9:00 PM</button>
+        </div>
+        <button class="book-btn" onclick="bookTicket('Avatar: The Way of Water')">Book Ticket</button>
+      </div>
+    </div>
+
+    <!-- Movie 2 -->
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/81G+0N5UmPL._AC_SY679_.jpg" alt="Avengers Movie">
+      <div class="card-content">
+        <h3>Avengers: Endgame</h3>
+        <p>The epic conclusion of Marvel’s Infinity Saga.</p>
+        <div class="timings">
+          <button>11:00 AM</button>
+          <button>2:45 PM</button>
+          <button>6:30 PM</button>
+          <button>10:15 PM</button>
+        </div>
+        <button class="book-btn" onclick="bookTicket('Avengers: Endgame')">Book Ticket</button>
+      </div>
+    </div>
+
+    <!-- Movie 3 -->
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/81xTX9vZ6hL._AC_SY679_.jpg" alt="Batman Movie">
+      <div class="card-content">
+        <h3>The Batman</h3>
+        <p>Dark, gritty, and thrilling Gotham story.</p>
+        <div class="timings">
+          <button>9:00 AM</button>
+          <button>12:30 PM</button>
+          <button>4:30 PM</button>
+          <button>8:30 PM</button>
+        </div>
+        <button class="book-btn" onclick="bookTicket('The Batman')">Book Ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Movie Ticket App | Designed by You
+  </footer>
+
+  <script>
+    function bookTicket(movieName) {
+      alert("🎟️ Your ticket for '" + movieName + "' has been booked successfully!");
+    }
+  </script>
+</body>
+</html>
